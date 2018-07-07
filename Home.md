@@ -14,3 +14,11 @@
 - [[未来]]整理当前对未来的看法与经验
 
 - [issue](https://github.com/yufree/yufree.cn/issues)主要是博客文章的想法收集与个人见解或不成熟创作
+
+- [*现代科研指北*](https://yufree.github.io/sciguide/)是关于科研基本功的
+
+- [*数据分析残卷*](https://yufree.github.io/datadown/)是关于数据分析的
+
+- [*环境黑板报*](https://yufree.github.io/hjhbb/)是关于环境主题的
+
+- [*metaworkflow*](https://github.com/yufree/metaworkflow)是关于代谢组学的
