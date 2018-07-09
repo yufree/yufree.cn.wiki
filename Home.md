@@ -19,6 +19,4 @@
 
 - [*数据分析残卷*](https://yufree.github.io/datadown/)是关于数据分析的
 
-- [*环境黑板报*](https://yufree.github.io/hjhbb/)是关于环境主题的
-
 - [*metaworkflow*](https://github.com/yufree/metaworkflow)是关于代谢组学的
